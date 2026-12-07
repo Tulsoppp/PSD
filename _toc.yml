@@ -22,4 +22,20 @@ chapters:
     sections:
       - file: Tugas/UTS/klasifikasi-jawatimur
       - file: Tugas/UTS/panduan
+  - file: views/klasifikasi-audio/klasifikasi-audio
+    sections:
+      - file: views/klasifikasi-audio/business-understanding
+      - file: views/klasifikasi-audio/data-understanding
+      - file: views/klasifikasi-audio/data-preprocessing
+      - file: views/klasifikasi-audio/modeling
+      - file: views/klasifikasi-audio/evaluation
+      - file: views/klasifikasi-audio/deployment
+  - file: views/klasifikasi-citra/klasifikasi-citra
+    sections:
+      - file: views/klasifikasi-citra/business-understanding
+      - file: views/klasifikasi-citra/data-understanding
+      - file: views/klasifikasi-citra/data-preprocessing
+      - file: views/klasifikasi-citra/modeling
+      - file: views/klasifikasi-citra/evaluation
+      - file: views/klasifikasi-citra/deployment
   

@@ -16,7 +16,11 @@ sphinx:
       - .venv
       - ".venv/*"
       - "_build/*"
-      - "views/*"
+      - "views/klasifikasi-spasial/*"
+      - "4-SEGMEN/*"
+      - "audio-classification-4-segment-main/*"
+      - "PROJEK-AUDIO/*"
+      - "DATA-CITRA/*"
 
 # Define the name of the latex output file for PDF builds
 latex:
